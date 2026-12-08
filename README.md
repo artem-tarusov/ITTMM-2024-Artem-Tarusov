@@ -21,8 +21,5 @@ The presented methodology not only demonstrates the applicability of reinforceme
 
 ## Publication references
 
-- **Paper — RUDN University repository:** https://repository.rudn.ru/en/records/article/record/163936/
-- **Proceedings — ITTMM 2024:** https://events.rudn.ru/event/236/attachments/743/1861/ittmm-2024.pdf
-- **Bibliographic record — Russian National Public Library for Science and Technology:** https://lib.dm-centre.ru/lib/document/gpntb/ESVODT/7cb8fbf4edb2d9548b76a29bc3597406/
-
-*The university-hosted publication links may be intermittently unavailable; the PDF in this repository serves as an accessible copy of the paper.*
+- **Paper — ITTMM 2024 (PDF):** https://events.rudn.su/event/236/papers/1409/files/1696-Tarusov.pdf
+- **Proceedings — ITTMM 2024 (PDF):** https://events.rudn.su/event/236/attachments/743/1861/ittmm-2024.pdf
