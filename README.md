@@ -1,11 +1,11 @@
 # Application of Deep Reinforcement Learning Methods to Maximize the Profit of a Securities Portfolio
 
-[Read the published paper (PDF)](paper.pdf)
-
 **Author:** Artem S. Tarusov  
 **Publication:** ITTMM 2024 Conference Proceedings, pp. 216–220 (oral presentation)  
 **Language:** Russian (with an English abstract)  
-**Original Russian title:** Применение методов глубокого обучения с подкреплением для максимизации прибыли портфеля ценных бумаг
+**Original Russian title:** Применение методов глубокого обучения с подкреплением для максимизации прибыли портфеля ценных бумаг  
+**Paper (PDF):** https://events.rudn.su/event/236/papers/1409/files/1696-Tarusov.pdf  
+**Proceedings (PDF):** https://events.rudn.su/event/236/attachments/743/1861/ittmm-2024.pdf
 
 ## Abstract
 
@@ -19,7 +19,4 @@ The presented methodology not only demonstrates the applicability of reinforceme
 
 **Key words and phrases:** information technology, machine learning, neural networks, reinforcement learning, stock market.
 
-## Publication references
-
-- **Paper — ITTMM 2024 (PDF):** https://events.rudn.su/event/236/papers/1409/files/1696-Tarusov.pdf
-- **Proceedings — ITTMM 2024 (PDF):** https://events.rudn.su/event/236/attachments/743/1861/ittmm-2024.pdf
+[Backup copy of the paper (PDF)](paper.pdf)
